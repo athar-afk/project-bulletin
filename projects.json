@@ -1,0 +1,236 @@
+[
+  {
+    "name": "HEALTHVAANI",
+    "presenter": "Nehal Singhal",
+    "role": "Product Owner — HealthVaani",
+    "updates": [
+      "Expanded language coverage: Added Marathi and Oriya support",
+      "Strengthened model performance: median score 0.88 with 74% rated Good/Excellent",
+      "Enhanced retrieval accuracy with a reranker in the pipeline",
+      "Established scalable knowledge pipeline for structured ingestion"
+    ],
+    "milestones": [
+      "Enabled multi-turn conversations with context retention",
+      "Conduct user research & FGDs with FLWs (ASHA) to validate usability",
+      "Onboard data collection and annotation agency",
+      "Demonstrate Talk to Data capability to the WCD team"
+    ],
+    "csf": [
+      "Timely approvals for pilot rollout in Odisha and Maharashtra by May",
+      "Ministry approval for integration with POSHAN Tracker (AWW track)",
+      "Completion of 2400 hrs voice data collection and 500 hrs annotation"
+    ],
+    "metrics": [
+      { "key": "Model Score", "val": "0.88" },
+      { "key": "Good/Excellent", "val": "74%" },
+      { "key": "Languages", "val": "5" }
+    ]
+  },
+  {
+    "name": "PROJECT ALPHA",
+    "presenter": "Rahul Mehta",
+    "role": "Engineering Lead",
+    "updates": [
+      "Backend APIs fully deployed to staging",
+      "Auth module completed with OAuth2 support",
+      "Performance benchmarks 40% above target"
+    ],
+    "milestones": [
+      "Load testing complete by April 18",
+      "Design review with stakeholders",
+      "Soft launch to beta users"
+    ],
+    "csf": [
+      "Infra budget approval before April 20",
+      "Security sign-off from IT team"
+    ],
+    "metrics": [
+      { "key": "APIs Live", "val": "24/26" },
+      { "key": "Uptime", "val": "99.8%" }
+    ]
+  },
+  {
+    "name": "DATA PLATFORM",
+    "presenter": "Priya Sharma",
+    "role": "Data Engineering Lead",
+    "updates": [
+      "Pipeline migrated to new orchestration framework",
+      "Data quality checks automated across 12 sources",
+      "Latency reduced by 35% after query optimisation"
+    ],
+    "milestones": [
+      "Dashboard v2 release next sprint",
+      "Onboard 3 new data sources",
+      "Run end-to-end data validation"
+    ],
+    "csf": [
+      "Vendor access credentials for source system",
+      "Sign-off from analytics team on schema changes"
+    ],
+    "metrics": [
+      { "key": "Sources", "val": "12" },
+      { "key": "Latency", "val": "-35%" }
+    ]
+  },
+  {
+    "name": "MOBILE APP",
+    "presenter": "Aisha Khan",
+    "role": "Product Manager",
+    "updates": [
+      "iOS v2.3 shipped with offline mode support",
+      "Push notification opt-in rate reached 68%",
+      "Accessibility audit completed, 12 fixes shipped"
+    ],
+    "milestones": [
+      "Android parity release by April 25",
+      "App Store feature submission",
+      "Beta cohort expanded to 500 users"
+    ],
+    "csf": [
+      "App Store review approval within SLA",
+      "QA sign-off on Android build"
+    ],
+    "metrics": [
+      { "key": "DAU", "val": "12k" },
+      { "key": "Rating", "val": "4.7" }
+    ]
+  },
+  {
+    "name": "SECURITY AUDIT",
+    "presenter": "Dev Kapoor",
+    "role": "InfoSec Lead",
+    "updates": [
+      "ISO 27001 pre-audit passed with zero critical findings",
+      "36 of 40 controls fully implemented",
+      "Penetration testing completed on all external endpoints"
+    ],
+    "milestones": [
+      "Final audit booked for June 1",
+      "Remaining 4 controls to close by May 15",
+      "Board-level risk report to be presented"
+    ],
+    "csf": [
+      "Legal review of data processing agreements",
+      "All teams complete mandatory security training"
+    ],
+    "metrics": [
+      { "key": "Controls", "val": "36/40" },
+      { "key": "Findings", "val": "0 Critical" }
+    ]
+  },
+  {
+    "name": "VENDOR PORTAL",
+    "presenter": "Meera Nair",
+    "role": "Operations Lead",
+    "updates": [
+      "Phase 1 delivered on schedule",
+      "30 vendors onboarded and active",
+      "Invoice processing time reduced by 50%"
+    ],
+    "milestones": [
+      "Phase 2 scoping begins Monday",
+      "Vendor training webinar scheduled",
+      "ERP integration kickoff"
+    ],
+    "csf": [
+      "ERP team availability for integration sprint",
+      "Legal approval on vendor agreements"
+    ],
+    "metrics": [
+      { "key": "Vendors", "val": "30" },
+      { "key": "Phase", "val": "2 of 3" }
+    ]
+  },
+  {
+    "name": "ANALYTICS SUITE",
+    "presenter": "Karan Verma",
+    "role": "Analytics Lead",
+    "updates": [
+      "Real-time dashboard live for 3 business units",
+      "Self-serve reporting adopted by 80 users",
+      "Data freshness improved from 24h to 15min"
+    ],
+    "milestones": [
+      "Predictive churn model to go live",
+      "Executive KPI dashboard launch",
+      "Training sessions for 2 remaining BUs"
+    ],
+    "csf": [
+      "Data governance policy sign-off",
+      "Model validation by risk team"
+    ],
+    "metrics": [
+      { "key": "Users", "val": "80" },
+      { "key": "Freshness", "val": "15 min" }
+    ]
+  },
+  {
+    "name": "CRM MIGRATION",
+    "presenter": "Sunita Rao",
+    "role": "CRM Programme Lead",
+    "updates": [
+      "Legacy CRM data cleaned and mapped to new schema",
+      "Sales team training completed for 120 reps",
+      "Custom workflows rebuilt in new platform"
+    ],
+    "milestones": [
+      "Parallel run ends April 20",
+      "Full cutover to new CRM on May 1",
+      "Post-go-live hypercare support for 2 weeks"
+    ],
+    "csf": [
+      "Zero data loss verified before cutover",
+      "IT helpdesk staffed for go-live weekend"
+    ],
+    "metrics": [
+      { "key": "Records", "val": "240k" },
+      { "key": "Reps Trained", "val": "120" }
+    ]
+  },
+  {
+    "name": "AI COPILOT",
+    "presenter": "Arjun Bose",
+    "role": "AI Product Lead",
+    "updates": [
+      "Copilot integrated into 3 internal tools",
+      "Response accuracy at 91% on internal evals",
+      "Feedback loop capturing 200+ daily ratings"
+    ],
+    "milestones": [
+      "Rollout to customer-facing teams next quarter",
+      "Fine-tuning on domain-specific corpus",
+      "Safety review with ethics board"
+    ],
+    "csf": [
+      "Ethics board review completed on time",
+      "Sufficient GPU budget for fine-tuning run"
+    ],
+    "metrics": [
+      { "key": "Accuracy", "val": "91%" },
+      { "key": "Tools Live", "val": "3" }
+    ]
+  },
+  {
+    "name": "INFRA UPGRADE",
+    "presenter": "Tanya Pillai",
+    "role": "Infrastructure Lead",
+    "updates": [
+      "Kubernetes cluster upgraded to v1.29",
+      "Cloud costs reduced by 22% via reserved instances",
+      "Disaster recovery drill completed successfully"
+    ],
+    "milestones": [
+      "Multi-region failover configuration",
+      "Observability stack fully deployed",
+      "Annual capacity review with CTO"
+    ],
+    "csf": [
+      "Procurement sign-off on reserved instance commitment",
+      "Dev teams adopt new deployment pipeline"
+    ],
+    "metrics": [
+      { "key": "Cost Saving", "val": "22%" },
+      { "key": "Uptime", "val": "99.99%" }
+    ]
+  }
+]
